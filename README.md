@@ -36,6 +36,7 @@ Here are some ideas to get you started:
 
 <h5> 🔭 I'm currently working on my research project on <em>Gesture Recognition based device control</em> </h5>
 <h5> 🌱 I’m currently learning <em>React</em> </h5>
+<h5> 🤔 I’m looking for <em>someone who can teach me hardware so that I can apply my software solutions into real products.</em></h5>
 <h5> 💬 Ask me about <em>Candle in Dark</em> </h5>
 <h5> ⚡ Fun fact: <em>I love making new things using programming</em> </h5>
 <h5> 📫 How to reach me:</h5>

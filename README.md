@@ -32,14 +32,14 @@ Here are some ideas to get you started:
 </p>
 
 <!--                                          Titles                          -->
-<h2 align="center">Software Developer | Technical Enthusiast | College Student</h2>
+<h2 align="center">Software Engineer | Tech Enthusiast | Part-time Sketch Artist</h2>
 
-<h5> 🔭 I'm currently working on my research project on <em>Gesture Recognition based device control</em> </h5>
-<h5> 🌱 I’m currently practising <em>React</em> </h5>
-<h5> 🤔 I’m looking for <em>someone who can teach me hardware so that I can apply my software solutions to real products.</em></h5>
-<h5> 💬 Ask me about <em>Candle in Dark</em> </h5>
-<h5> ⚡ Fun fact: <em>I love making new practical projects</em> </h5>
-<h5> 📫 How to reach me:</h5>
+<h4> 🔭 I'm currently working on a project called <em>RaDAR</em>. More details coming soon ... </h4>
+<h4> 🌱 I’m currently practising honing my skills in <em>System Architecture Design</em> </h4>
+<h4> 🤔 I’m looking for <em>someone who can teach me hardware so that I can apply my software solutions to real products.</em></h4>
+<h4> 💬 Ask me about <em>RaDAR</em> </h4>
+<h4> ⚡ Fun fact: <em>I love making new practical projects and sketch</em> </h4>
+<h4> 📫 How to reach me:</h4>
 
 <!--                                        Social Media                      -->
 <p align="center">
@@ -77,44 +77,60 @@ Here are some ideas to get you started:
 
 <!--                                     Skills section                        -->
 
-<img align="right" src="https://monophy.com/media/QYSag6x86oZhG2KcFQ/monophy.gif" width="200px">
 <h2>Skills</h2>
   <details open>
-    <summary><h4><i>:mountain_snow:Languages I know</i></h4></summary>
+    <summary><h4><i>Programming Languages</i></h4></summary>
     <p align="left">
       &nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/java-coffee-cup-logo--v2.gif" height="40" width="40" /> -->
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/c-plus-plus-logo.png" height="40" width="40" /> -->
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/python--v2.gif" height="40" width="40" /> -->
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original-wordmark.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/dart.png" height="40" width="40" /> -->
+      &nbsp;&nbsp;
+    </p>
+  </details>
+
+  <details open>
+    <summary><h4><i>Database Tech Stack</i></h4></summary>
+    <p align="left">
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" height="6%" width="6%"/>
+      &nbsp;
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="6%" width="6%"/>
+      &nbsp;
+      &nbsp;      
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original-wordmark.svg" height="6%" width="6%"/>
+      &nbsp;
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" height="6%" width="6%"/>
+      &nbsp;
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original-wordmark.svg" height="6%" width="6%"/>     
       &nbsp;&nbsp;
     </p>
   </details>
   
   <details open>
-    <summary><h4><i>:earth_asia:Web Development I know</i></h4></summary>
+    <summary><h4><i>Web Development Tech Stack</i></h4></summary>
     <p align="left">  
       &nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/html-5--v2.png" height="40" width="40" /> -->
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/css3.png" height="40" width="40" /> -->
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="6%" width="6%"/>
-<!--       <img src="https://img.icons8.com/color/2x/javascript--v2.gif" height="40" width="40" /> -->
+      &nbsp;
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="6%" width="6%"/>    
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" height="6%" width="6%"/>
@@ -124,45 +140,54 @@ Here are some ideas to get you started:
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original-wordmark.svg" height="6%" width="6%"/>
-<!--       <img src="https://img.icons8.com/color/2x/bootstrap.png" height="40" width="40" /> -->
       &nbsp;&nbsp;
     </p>
   </details>
   
   <details open>
-    <summary><h4><i>:hammer_and_wrench:Technologies I am familiar with</i></h4></summary>
+    <summary><h4><i>Technologies I am familiar with</i></h4></summary>
     <p align="left"> 
       &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="6%" width="6%"/>
+      &nbsp;
+      &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/flutter.png" height="40" width="40" /> -->
+      &nbsp;
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original-wordmark.svg" height="6%" width="6%"/>
+      &nbsp;
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original-wordmark.svg" height="6%" width="6%"/>    
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="6%" width="6%"/>    
       &nbsp;
       &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/git.png" height="40" width="40" /> -->
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" height="6%" width="6%"/>
+      &nbsp;
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original-wordmark.svg" height="6%" width="6%"/>
       &nbsp;&nbsp;
     </p>
   </details>
 
   <details open>
-    <summary><h4><i>:motorcycle:IDEs I have worked with</i></h4></summary>
+    <summary><h4><i>IDEs I have worked with</i></h4></summary>
     <p align="left">
       &nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/visual-studio-code-2019.png" height="40" width="40" /> -->
       &nbsp;
       &nbsp;
       <img src="https://img.icons8.com/color/2x/sublime-text.png" height="6%" width="6%"/>
-  <!--     <img src="https://img.icons8.com/color/2x/sublime-text.png" height="40" width="40" /> -->
       &nbsp;
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" height="6%" width="6%"/>
       &nbsp;
       &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" height="6%" width="6%"/>    
-  <!--     <img src="https://img.icons8.com/color/2x/jetbrains.png" height="40" width="40" /> -->    
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" height="6%" width="6%"/>
+      &nbsp;
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" height="6%" width="6%"/>    
       &nbsp;&nbsp;
     </p>
   </details>
@@ -174,7 +199,9 @@ Here are some ideas to get you started:
 <br>
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=muditgarg48&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=1588DDD3&stroke=1588DDD3&fire=B37920&currStreakNum=B37920&sideNums=B37920&currStreakLabel=B37920&sideLabels=77A2B5">
 
-<br>
-<h2>The End</h2>
-<br>
-<img src="https://i.gifer.com/4Cb2.gif" width="500px">
+<p align="center">
+  <br>
+  <h2>The End</h2>
+  <br>
+  <img src="https://i.gifer.com/4Cb2.gif" width="500px">
+</p>

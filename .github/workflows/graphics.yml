@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test scripts/
+      - run: node --test scripts/render.test.mjs
       - run: node scripts/render.mjs out
         env:
           GITHUB_TOKEN: ${{ github.token }}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 284" role="img" aria-labelledby="t">
+<title id="t">Career as a git graph, 2019 to now</title>
+<style>
+text { font-family: Geist, system-ui, -apple-system, "Segoe UI", sans-serif; fill: #8fa3b3; }
+.mono { font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.ink { fill: #f4f8fb; }
+.b { font-weight: 700; }
+.draw { fill: none; stroke-linecap: round; stroke-dasharray: 1; animation: draw 1.8s ease-out both; }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<path class="draw" pathLength="1" d="M14 195H444.5" stroke="#a78bfa" stroke-width="5"/>
+<path class="draw" pathLength="1" d="M203 195C224 195 213.5 115 234.5 115H407.8C434 115 423.5 195 444.5 195" stroke="#a78bfa" stroke-width="5"/>
+<path class="draw" pathLength="1" d="M344.8 115C365.8 115 350 52 371 52H413C439.3 52 439.3 120 444.5 195" stroke="#00abf0" stroke-width="5"/>
+<path class="draw" pathLength="1" d="M444.5 195H581" stroke="#a78bfa" stroke-width="5"/>
+<path class="draw" pathLength="1" d="M581 195H836" stroke="#00abf0" stroke-width="5"/>
+<path class="draw" pathLength="1" d="M654.5 195C680.8 195 659.8 115 686 115H836" stroke="#ffc857" stroke-width="5"/>
+<circle cx="14" cy="195" r="9" fill="#a78bfa"/><text class="ink b" x="7" y="224" font-size="18">Thapar, B.Tech</text><text x="7" y="243" font-size="15">Patiala</text>
+<circle cx="234.5" cy="115" r="9" fill="#a78bfa"/><text class="ink b" x="227.5" y="74" font-size="18">Trinity, B.A.I.</text><text x="227.5" y="93" font-size="15">Dublin</text>
+<circle cx="371" cy="52" r="9" fill="#00abf0"/><text class="ink b" x="364" y="16" font-size="18">General Motors</text><text x="364" y="35" font-size="15">software intern</text>
+<circle cx="444.5" cy="195" r="9" fill="#a78bfa"/><text class="ink b" x="437.5" y="224" font-size="18">Trinity, M.A.I.</text><text x="437.5" y="243" font-size="15">Dublin</text>
+<circle cx="581" cy="195" r="9" fill="#00abf0"/><text class="ink b" x="574" y="224" font-size="18">Gravitad</text><text x="574" y="243" font-size="15">frontend and AI</text>
+<circle cx="686" cy="115" r="9" fill="#ffc857"/><text class="ink b" x="679" y="74" font-size="18">Freelance</text><text x="679" y="93" font-size="15">small businesses</text>
+<circle cx="749" cy="195" r="9" fill="#00abf0"/><text class="ink b" x="840" y="224" font-size="18" text-anchor="end">AI/ML engineer</text><text x="840" y="243" font-size="15" text-anchor="end">New Delhi, now</text>
+<text class="mono" x="56" y="278" font-size="14" text-anchor="middle">2020</text><path d="M56 254v7" stroke="#8fa3b3"/><text class="mono" x="161" y="278" font-size="14" text-anchor="middle">2021</text><path d="M161 254v7" stroke="#8fa3b3"/><text class="mono" x="266" y="278" font-size="14" text-anchor="middle">2022</text><path d="M266 254v7" stroke="#8fa3b3"/><text class="mono" x="371" y="278" font-size="14" text-anchor="middle">2023</text><path d="M371 254v7" stroke="#8fa3b3"/><text class="mono" x="476" y="278" font-size="14" text-anchor="middle">2024</text><path d="M476 254v7" stroke="#8fa3b3"/><text class="mono" x="581" y="278" font-size="14" text-anchor="middle">2025</text><path d="M581 254v7" stroke="#8fa3b3"/><text class="mono" x="686" y="278" font-size="14" text-anchor="middle">2026</text><path d="M686 254v7" stroke="#8fa3b3"/>
+</svg>
